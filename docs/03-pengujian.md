@@ -49,7 +49,11 @@ Data contoh: `TRP-001` (Bali, 30 orang, 5 Feb 2027, total Rp45.000.000, DP Rp15.
 Ringkasan: 29 lulus, 0 gagal, total 29 test case.
 ```
 
-*(Tambahkan screenshot terminal hasil `npm test` yang kalian jalankan sendiri di sini.)*
+### Bukti Pengujian
+
+Berikut merupakan screenshot hasil pengujian otomatis menggunakan perintah `npm test`.
+
+![Bukti hasil pengujian 29 test case](bukti-npm-test.png)
 
 ## 3. Pengujian Manual lewat Menu
 

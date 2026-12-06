@@ -19,12 +19,12 @@ const bali = cariDestinasi("Bali")!;
 uji("TC01", "Hitung biaya Bali, 30 orang, hari biasa = 45.000.000", hitungBiayaPaket(bali, "2027-02-05", 30) === 45000000);
 uji("TC02", "Hitung biaya Bali, 30 orang, high season = 57.000.000", hitungBiayaPaket(bali, "2026-12-25", 30) === 57000000);
 uji("TC03", "Batas awal & akhir high season dihitung", isHighSeason("2026-12-20") && isHighSeason("2027-01-05") && !isHighSeason("2027-01-06"));
+
 {
   const daftar = salin();
   const h = buatBooking({ pelanggan: "CV Maju", destinasi: "Bromo", tanggal: "2027-03-01", jumlahPeserta: 10 }, daftar);
   uji("TC04", "Booking valid berhasil, ID = TRP-003, total 4.500.000", h.berhasil && h.booking?.id === "TRP-003" && h.booking?.totalBiaya === 4500000);
 }
-
 uji("TC05", "DP 0 -> BELUM_BAYAR", verifikasiDP(10000000, 0) === "BELUM_BAYAR");
 uji("TC06", "DP 20% -> DP_KURANG", verifikasiDP(10000000, 2000000) === "DP_KURANG");
 uji("TC07", "DP tepat 30% -> DP_VALID (batas)", verifikasiDP(10000000, 3000000) === "DP_VALID");
@@ -46,8 +46,8 @@ uji("TC08", "Bayar penuh -> LUNAS", verifikasiDP(10000000, 10000000) === "LUNAS"
 
 {
   const daftar = salin();
-  const h = buatBooking({ pelanggan: "PT Contoh Sejahtera", destinasi: "Outbound Batu", tanggal: "2027-02-12", jumlahPeserta: 20 }, daftar);
-  uji("TC14", "Booking duplikat ditolak", !h.berhasil);
+  const h = buatBooking({ pelanggan: "PT Teripta Sejahtera", destinasi: "Outbound Batu", tanggal: "2027-02-12", jumlahPeserta: 20 }, daftar);
+  uji("TC14", "Booking dengan pelanggan, destinasi, dan tanggal sama ditolak", !h.berhasil);
 }
 
 {

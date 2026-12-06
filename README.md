@@ -1,4 +1,4 @@
-# Sistem Operasional PT. Teripta Indoplan Malang (CLI TypeScript)
+# Sistem Operasional PT. Teripta Indoplan Malang
 
 Proyek UAS Project Based Learning – Dasar Pemrograman, Kelas TRPL.
 
@@ -43,8 +43,6 @@ Program CLI (Terminal) berbasis TypeScript dengan fitur:
 > **Catatan:** harga, modal, nama driver, dan periode high season di `src/data.ts` adalah **data contoh**. Ganti dengan data asli dari mitra.
 
 ## Cara Menjalankan
-
-Prasyarat: [Node.js](https://nodejs.org) (versi 18 ke atas) dan Visual Studio Code.
 
 ```bash
 # 1. Clone repository

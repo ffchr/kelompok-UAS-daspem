@@ -46,7 +46,7 @@ Program CLI (Terminal) berbasis TypeScript dengan fitur:
 
 ```bash
 # 1. Clone repository
-git clone <URL-REPOSITORY-KELOMPOK>
+git clone https://github.com/ffchr/kelompok-UAS-daspem
 cd teripta-booking-cli
 
 # 2. Install dependensi
